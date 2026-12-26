@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+// من بلد عربي أو جهازه عربي: الصفحة دي. غير كده: الإنجليزي. اختيار الزائر بنفسه أهم، ومحركات البحث بتشوف الصفحتين.
+(() => {
+  let picked; try { picked = localStorage.lang; } catch {}
+  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+  const arab = /Cairo|Egypt|Riyadh|Dubai|Kuwait|Qatar|Bahrain|Muscat|Aden|Baghdad|Amman|Beirut|Damascus|Gaza|Hebron|Tripoli|Libya|Tunis|Algiers|Casablanca|El_Aaiun|Khartoum|Nouakchott/.test(zone) || navigator.languages.some(l => l.startsWith("ar"));
+  if ((picked || (arab ? "ar" : "en")) === "en" && !/bot|crawl|spider|slurp|facebookexternalhit|whatsapp/i.test(navigator.userAgent)) location.replace("en/index.html" + location.hash);
+})();
+</script>
+<title>تحميل برنامج CleanScene (كلين سين) مجاناً: يشيل المشاهد الخادشة من الأفلام</title>
+<meta name="description" content="حمّل كلين سين CleanScene، برنامج مجاني لويندوز بيشيل المشاهد الخادشة من الأفلام والمسلسلات صوت وصورة ويكتم الشتايم. بيشتغل على جهازك من غير إنترنت.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="darkreader-lock">
+<meta name="theme-color" content="#174873">
+<link rel="canonical" href="https://mohamedgold.github.io/cleanscene/">
+<link rel="alternate" hreflang="ar" href="https://mohamedgold.github.io/cleanscene/">
+<link rel="alternate" hreflang="en" href="https://mohamedgold.github.io/cleanscene/en/">
+<link rel="alternate" hreflang="x-default" href="https://mohamedgold.github.io/cleanscene/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://mohamedgold.github.io/cleanscene/">
+<meta property="og:title" content="CleanScene: اتفرّج مع عيلتك من غير مشاهد خادشة">
+<meta property="og:description" content="برنامج مجاني لويندوز بيشيل المشاهد الخادشة من الأفلام والمسلسلات ويكتم الشتايم.">
+<meta property="og:image" content="https://mohamedgold.github.io/cleanscene/share-ar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CleanScene","alternateName":["كلين سين","Clean Scene"],"url":"https://mohamedgold.github.io/cleanscene/","image":"https://mohamedgold.github.io/cleanscene/share-ar.jpg","description":"برنامج مجاني لويندوز بيشيل المشاهد الخادشة من الأفلام والمسلسلات صوت وصورة ويكتم الشتايم، من غير إنترنت.","operatingSystem":"Windows 10, Windows 11","applicationCategory":"MultimediaApplication","softwareVersion":"3.0","fileSize":"3.7GB","inLanguage":["ar","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"محمد طارق أحمد عبد المجيد"}}
+</script>
+</head>
+<body>
+
+<header class="blue">
+<nav><b><img src="icon.png" alt="">CleanScene</b><a href="#what">بيعمل إيه</a><a href="#how">طريقة الاستخدام</a><a href="#ask">أسئلة</a><a href="#get">التحميل</a><a class="lang" id="lang" href="en/index.html" hreflang="en" lang="en" dir="ltr">English</a></nav>
+<div class="hero">
+<div>
+<h1>اتفرّج مع عيلتك من غير مشاهد خادشة</h1>
+<p>CleanScene (كلين سين) برنامج مجاني على ويندوز. بتديله الفيلم أو المسلسل، فبيشوفه كله لوحده ويشيل المشاهد الخادشة صوت وصورة، ويطلّعلك نسخة نضيفة.</p>
+<a class="btn" href="#get">حمّل البرنامج</a>
+<p class="small">بيشتغل على جهازك من غير إنترنت، وأفلامك ما بتتبعتش لأي مكان.</p>
+</div>
+<img src="family.svg" width="640" height="500" alt="عيلة قاعدة على الكنبة بتتفرج على التلفزيون">
+</div>
+</header>
+
+<section id="what">
+<h2>المشهد الخادش بيتشال، وباقي الفيلم زي ما هو</h2>
+<div id="film">
+<div class="strip"><svg id="reel" viewBox="0 0 1160 306" role="img" aria-label="شريط فيلم: البرنامج بيمشي على اللقطات، يقصّ المشهد الخادش، يحط مربع أسود على اللبس المكشوف، يكتم الشتيمة، وبعدين يوصّل الباقي ببعض" data-text='{"same":"مشهد عادي","bad":"مشهد خادش","cut":"اتقصّ","dress":"لبس مكشوف","box":"مربع أسود","curse":"شتيمة","mute":"اتكتمت"}'></svg></div>
+<p class="cap" aria-hidden="true"><span class="c1">بيشوف الفيلم كله لقطة لقطة</span><span class="c2">بيقصّ المشهد الخادش</span><span class="c3">وبيوصّل الباقي ببعض</span></p>
+<button class="stop" id="stop" hidden data-stop="وقّف الحركة" data-go="شغّل الحركة">وقّف الحركة</button>
+</div>
+<div class="three">
+<div><h3>بيقصّ</h3><p>العُري والبوس ومشاهد السرير بتتشال صوت وصورة، واللي قبلها بيتوصّل باللي بعدها.</p></div>
+<div><h3>بيغطّي</h3><p>اللبس الضيّق أو المكشوف بيتحط عليه مربع أسود بيمشي مع الشخص، والمشهد يكمّل عادي.</p></div>
+<div><h3>بيكتم</h3><p>الشتايم بالعربي والإنجليزي صوتها بيتكتم، وسطر الترجمة المكتوب على الصورة بيتغطّى.</p></div>
+</div>
+</section>
+
+<section id="how" class="teal">
+<div class="app">
+<div>
+<h2>تختار الفيديو وتسيبه يشتغل</h2>
+<ol>
+<li><b>اختار فيلم، أو لحد 10 حلقات مرة واحدة.</b> بيشتغلوا ورا بعض بالترتيب.</li>
+<li><b>دوس ابدأ.</b> تقدر تكمّل شغلك على الجهاز، والبرنامج بيهدّي لوحده، والويندوز مش هينام.</li>
+<li><b>افتح النسخة النضيفة.</b> هتلاقي مكتوب كام مشهد اتشال وكام كلمة اتكتمت، والفيديو الأصلي زي ما هو.</li>
+</ol>
+</div>
+<figure><img src="app-ar.webp" width="1240" height="1050" loading="lazy" alt="شاشة البرنامج وفيها أربع حلقات خلصت"></figure>
+</div>
+</section>
+
+<section id="ask">
+<div class="two">
+<div>
+<h2>محتاج إيه على جهازك</h2>
+<dl>
+<dt>النظام</dt><dd>ويندوز 10 أو 11، نسخة 64-bit</dd>
+<dt>كارت شاشة حديث</dt><dd><bdi>NVIDIA</bdi> أو <bdi>AMD</bdi> أو <bdi>Intel</bdi>. البرنامج بيستخدمه لوحده وبيبقى أسرع بكتير</dd>
+<dt>كارت قديم أو من غير كارت</dt><dd>بيشتغل برضه على البروسيسور، بس أبطأ</dd>
+<dt>المساحة</dt><dd>حوالي 5 جيجا للبرنامج، غير مساحة الأفلام</dd>
+<dt>الإنترنت</dt><dd>للتحميل بس</dd>
+<dt>الفيديوهات</dt><dd><bdi>MP4, MKV, AVI, MOV, WMV, WebM, TS</bdi> وغيرها</dd>
+</dl>
+</div>
+<div>
+<h2>أسئلة</h2>
+<div>
+<details open><summary>هل بيمسك كل حاجة؟</summary><p>البرنامج حريص زيادة، فساعات هيقصّ أو يغطّي حاجة عادية. ومفيش برنامج بيمسك 100%، فلو هتشغّل لأطفال عدّي على النسخة بنفسك الأول.</p></details>
+<details><summary>هل الفيلم بيترفع على النت؟</summary><p>لأ. كل حاجة بتحصل على جهازك، والبرنامج بيشتغل والنت مقفول.</p></details>
+<details><summary>هل الفيلم الأصلي بيتغيّر؟</summary><p>لأ. البرنامج بيعمل نسخة جديدة في المكان اللي تختاره.</p></details>
+<details><summary>بيشتغل على الموبايل أو الماك؟</summary><p>لأ، ويندوز بس. لكن النسخة النضيفة اللي بيطلّعها ملف <bdi>MP4</bdi> عادي، تقدر تشغّله على الموبايل أو التلفزيون.</p></details>
+<details><summary>ينفع أزوّد كلمات تتكتم؟</summary><p>أيوه. افتح ملف <bdi>curse-words.txt</bdi> في فولدر البرنامج واكتب كل كلمة في سطر.</p></details>
+<details><summary>ويندوز طلّع رسالة تحذير أول ما فتحته</summary><p>ده بيحصل مع أي برنامج جديد ملوش توقيع مدفوع. دوس <bdi>More info</bdi> وبعدها <bdi>Run anyway</bdi>.</p></details>
+</div>
+</div>
+</div>
+</section>
+
+<section id="get" class="blue">
+<div class="two">
+<div>
+<h2>حمّل CleanScene 3.0 مجاناً</h2>
+<p class="lead">ملف ZIP واحد فيه البرنامج كله، حوالي 3.7 جيجا.</p>
+<a class="btn" id="now" href="#get" aria-disabled="true">تحميل الآن</a>
+<p class="small" id="say" role="status" data-ok="الملف كبير، فلو النت فصل كمّله من قايمة التنزيلات في المتصفح." data-spare="المكان الأساسي مش بيرد دلوقتي، فالزرار ده هينزّلك نفس الملف من Google Drive.">الرابط هيتضاف بعد رفع الملف.</p>
+<details id="spare" hidden><summary>التحميل مش شغّال؟</summary>
+<ul>
+<li><a data-link="drive">نزّل نفس الملف من <bdi>Google Drive</bdi></a>. لو كتبلك إنه كبير على الفحص، دوس <bdi>Download anyway</bdi>.</li>
+<li>لو ده كمان واقف، البرنامج على جزأين: <a data-link="part1">الجزء الأول</a> و<a data-link="part2">الجزء التاني</a>. وإنت بتفكهم اكتب <bdi>C:\CleanScene</bdi> كمكان للاتنين.</li>
+</ul>
+</details>
+<ol>
+<li>بعد ما ينزل، كليك يمين عليه واختار <bdi>Extract All</bdi>.</li>
+<li>افتح فولدر <bdi>CleanScene</bdi> ودوس على <bdi>CleanScene.exe</bdi>. مفيش تسطيب.</li>
+</ol>
+<p class="small">إنت على الموبايل؟ <a href="https://wa.me/?text=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D8%A8%D9%8A%D8%B4%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%87%D8%AF%20%D8%A7%D9%84%D8%AE%D8%A7%D8%AF%D8%B4%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A3%D9%81%D9%84%D8%A7%D9%85%3A%20https%3A%2F%2Fmohamedgold.github.io%2Fcleanscene%2F" target="_blank" rel="noopener">ابعت الرابط على واتساب</a> لنفسك أو لحد محتاجه.</p>
+</div>
+<div>
+<h2>الترخيص والتواصل</h2>
+<p class="lead">© 2026 محمد طارق أحمد عبد المجيد. جميع الحقوق محفوظة.</p>
+<ul>
+<li>مسموح تستخدمه مجاناً للاستخدام الشخصي.</li>
+<li>ممنوع بيعه أو تعديله أو نشره باسم حد تاني من غير إذن كتابي من صاحبه.</li>
+<li>المكونات الخارجية اللي معاه (زي <bdi>FFmpeg</bdi>) ليها تراخيصها.</li>
+<li>للتواصل: <a href="tel:+201205056806"><bdi>01205056806</bdi></a></li>
+</ul>
+</div>
+</div>
+</section>
+
+<script src="site.js"></script>
+</body>
+</html>
