@@ -1,6 +1,6 @@
 // روابط التحميل: المكان الوحيد اللي بيتغيّر لما نرفع نسخة جديدة. الفاضي بيستخبّى من الصفحة لوحده.
 const LINKS = {
-  main: "",   // Hugging Face
+  main: "https://huggingface.co/MohamedGold50/CleanScene/resolve/main/CleanScene-3.0.zip?download=true",  // Hugging Face
   drive: "",  // Google Drive: نفس الملف
   part1: "", part2: "",  // GitHub: آخر حل، البرنامج على جزأين
 };
