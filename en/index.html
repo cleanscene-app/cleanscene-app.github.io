@@ -32,13 +32,21 @@
 <nav><b><img src="../icon.png" alt="">CleanScene</b><a href="#what">What it does</a><a href="#how">How to use it</a><a href="#ask">Questions</a><a href="#get">Download</a><a class="lang" id="lang" href="../index.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></nav>
 <div class="hero">
 <div>
-<h1>Watch with your family, without the immodest scenes</h1>
-<p class="for">With family, with friends or on your own: watch with peace of mind, without scenes that bother you or weigh on your conscience.</p>
+<h1>Watch <span class="swap"><span class="on">with family,</span><span>with friends,</span><span>on your own,</span></span><br>without immodest scenes</h1>
+<p class="for">With peace of mind: no scenes that bother you or weigh on your conscience.</p>
 <p>CleanScene is a free Windows app. Give it a movie or a series: it watches the whole thing by itself, cuts the immodest scenes, picture and sound, and gives you a clean copy.</p>
 <a class="btn" href="#get">Get the app</a>
 <p class="small">It runs on your PC without internet. Your movies are never sent anywhere.</p>
 </div>
-<img src="../family.svg" width="640" height="500" alt="A family on the sofa watching TV">
+<div class="show" id="show">
+<div class="pics">
+<img class="on" src="../family.svg" width="640" height="500" alt="A family on the sofa watching TV">
+<img src="../friends.svg" width="640" height="500" alt="Three friends on the sofa watching a movie with popcorn">
+<img src="../alone.svg" width="640" height="500" alt="One person in an armchair watching a movie, a cat beside them">
+<p class="swap"><span class="on">With family: no remote panic</span><span>With friends: fun, never awkward</span><span>On your own: a clear conscience</span></p>
+</div>
+<div class="who" hidden><button type="button" aria-pressed="true">Family</button><button type="button" aria-pressed="false">Friends</button><button type="button" aria-pressed="false">On your own</button></div>
+</div>
 </div>
 </header>
 
@@ -50,9 +58,10 @@
 <button class="stop" id="stop" hidden data-stop="Stop the motion" data-go="Play the motion">Stop the motion</button>
 </div>
 <div class="three">
-<div><h3>It cuts</h3><p>Nudity, kissing and bed scenes are removed, picture and sound, and the parts around them are joined.</p></div>
-<div><h3>It covers</h3><p>Tight or revealing clothes get a black box that moves with the person, and the scene goes on.</p></div>
-<div><h3>It mutes</h3><p>Arabic and English swear words are silenced, and the subtitle line printed on the picture is covered.</p></div>
+<div><h3>It cuts</h3><ul><li>Nudity, even in dim light</li><li>Kissing and bed scenes</li><li>Sexual touching, even with clothes on</li><li>Obscene hand gestures</li></ul><p>They go, picture and sound, and the parts around them are joined.</p></div>
+<div><h3>It covers</h3><ul><li>Low necklines and tight clothes</li><li>Shorts and dresses above the knee</li><li>Any revealing clothes in a normal scene</li></ul><p>With a black box that moves with the person, and the scene goes on.</p></div>
+<div><h3>It mutes</h3><ul><li>Swear words in Arabic and English</li><li>Sexual words and insults to religion</li><li>Sexual sounds, even from behind a curtain</li><li>The subtitle line printed on the picture gets covered</li></ul><p>Only the word is silenced. The rest of the talk stays.</p></div>
+<div class="rest"><h3>It leaves the rest alone</h3><p>Action, jokes and normal talk stay where they are, at the original picture size. Please note: the app does not remove violence or blood.</p></div>
 </div>
 </section>
 
@@ -62,7 +71,7 @@
 <h2>Pick the video and leave it to work</h2>
 <ol>
 <li><b>Pick a movie, or up to 10 episodes at once.</b> They run one after another, in order.</li>
-<li><b>Press Start.</b> You can keep using your PC: the app eases off by itself, and Windows will not go to sleep.</li>
+<li><b>Press Start.</b> You can keep using your PC: the app eases off by itself, and Windows will not go to sleep. If you need the whole PC, there is a Pause button.</li>
 <li><b>Open the clean copy.</b> You see how many scenes were removed and how many words were muted. The original video is not touched.</li>
 </ol>
 </div>
@@ -78,6 +87,8 @@
 <dt>System</dt><dd>Windows 10 or 11, 64-bit</dd>
 <dt>Modern graphics card</dt><dd>NVIDIA, AMD or Intel. The app uses it by itself and runs much faster</dd>
 <dt>Old card, or none</dt><dd>It still works on the processor, only slower</dd>
+<dt>Time</dt><dd>A two-hour movie takes around an hour on a card like the RTX&nbsp;3050. With no card it takes much longer than the movie itself</dd>
+<dt>Working speed</dt><dd>You choose it in the app: Auto, Full power, Balanced or processor only</dd>
 <dt>Space</dt><dd>About 5 GB for the app, plus room for your movies</dd>
 <dt>Internet</dt><dd>Only for the download</dd>
 <dt>Videos</dt><dd>MP4, MKV, AVI, MOV, WMV, WebM, TS and more</dd>
@@ -89,6 +100,8 @@
 <details open><summary>Does it catch everything?</summary><p>It is strict on purpose, so it sometimes cuts or covers something harmless. No program catches 100%, so if children will watch, go through the clean copy yourself first.</p></details>
 <details><summary>Is my movie uploaded anywhere?</summary><p>No. Everything happens on your PC, and the app works with the internet off.</p></details>
 <details><summary>Does the original movie change?</summary><p>No. The app makes a new copy in the folder you choose.</p></details>
+<details><summary>Do the subtitles stay?</summary><p>Subtitles printed on the picture stay. Separate subtitles that you turn on and off are not carried into the clean copy, and the timing of an outside subtitle file will be off after the cuts, so a copy with printed subtitles is the better choice. If the movie has several audio languages, only the first is kept.</p></details>
+<details><summary>Can I pause it and go on later?</summary><p>Yes, with the Pause button, as long as the app stays open. If you close it in the middle of a movie, that movie starts over; episodes that are already finished can be skipped.</p></details>
 <details><summary>Does it run on a phone or a Mac?</summary><p>No, Windows only. The clean copy is a normal MP4 file, so you can play it on a phone or a TV.</p></details>
 <details><summary>Can I add my own words to mute?</summary><p>Yes. Open curse-words.txt in the app folder and write one word per line.</p></details>
 <details><summary>Windows showed a warning when I first opened it</summary><p>That happens with any new app that has no paid signature. Press More info, then Run anyway.</p></details>

@@ -60,3 +60,13 @@ if (LINKS.main) {
     new IntersectionObserver((e, me) => { if (e.some(x => x.isIntersecting)) { me.disconnect(); for (const el of [box, svg.parentNode]) el.classList.add("play"); } }, { threshold: .4 }).observe(svg.parentNode);  // مش الشريط نفسه: على الموبايل أعرض من الشاشة
   }
 }
+
+// ---- الصورة والعنوان بيتبدّلوا مع بعض: العيلة، الصحاب، لوحدك. اللي يدوس على زرار بتقف على اختياره ----
+{
+  const tabs = [...$("show").querySelectorAll("button")], pics = $("show").querySelectorAll("img"), swaps = document.querySelectorAll(".swap");
+  let i = 0;
+  const go = n => { i = n; tabs.forEach((b, k) => { b.setAttribute("aria-pressed", k === n); for (const el of [pics[k], ...[...swaps].map(s => s.children[k])]) el.classList.toggle("on", k === n); }); };
+  const timer = matchMedia("(prefers-reduced-motion:reduce)").matches ? 0 : setInterval(() => go((i + 1) % tabs.length), 5000);
+  tabs.forEach((b, k) => b.addEventListener("click", () => { clearInterval(timer); go(k); }));
+  tabs[0].parentNode.hidden = false;
+}
