@@ -4,6 +4,6 @@
 
 A free Windows app that cuts immodest scenes out of movies and series and mutes swearing. It works offline.
 
-**التحميل / Download:** https://mohamedgold.github.io/cleanscene/
+**التحميل / Download:** https://cleanscene-app.github.io/
 
 © 2026 محمد طارق أحمد عبد المجيد (Mohamed Tarek Ahmed AbdelMageed). All rights reserved.
