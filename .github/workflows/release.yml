@@ -1,0 +1,56 @@
+# نسخة احتياطي: بتاخد الـ ZIP من Hugging Face وتنشره هنا على جزأين، لأن GitHub بيرفض الملف اللي 2 جيجا أو أكتر.
+# لنسخة جديدة: غيّر VERSION وSHA256 وارفع الملف ده.
+name: Release in two parts
+on:
+  push:
+    paths: [.github/workflows/release.yml]
+permissions:
+  contents: write
+env:
+  VERSION: "3.0"
+  SHA256: a99a765966156baaebfdda084c1fd67a7405e34f94450b58eb0d7cb9c97a3529
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the ZIP and check it
+        run: |
+          curl -fL --retry 5 -o all.zip "https://huggingface.co/MohamedGold50/CleanScene/resolve/main/CleanScene-$VERSION.zip"
+          echo "$SHA256  all.zip" | sha256sum -c
+      - name: Split it
+        shell: python
+        run: |
+          import os, shutil, zipfile
+          v, top = os.environ["VERSION"], "CleanScene/"
+          names = [f"CleanScene-{v}-part1.zip", f"CleanScene-{v}-part2.zip"]
+          with zipfile.ZipFile("all.zip") as src:
+              out = [zipfile.ZipFile(n, "w", zipfile.ZIP_DEFLATED, compresslevel=6) for n in names]
+              for i in src.infolist():
+                  path = i.filename.removeprefix(top)  # no top folder: both parts are extracted into the same place
+                  new = zipfile.ZipInfo(path, i.date_time)
+                  new.compress_type, new.file_size = zipfile.ZIP_DEFLATED, i.file_size
+                  big = path.startswith(("models/whisper", "models/clip"))
+                  with src.open(i) as a, out[big].open(new, "w") as b:
+                      shutil.copyfileobj(a, b, 1 << 20)
+              for z in out:
+                  z.close()
+              want = {i.filename.removeprefix(top): i.CRC for i in src.infolist()}
+          got = {}
+          for n in names:
+              size = os.path.getsize(n)
+              print(n, size)
+              assert size < 2**31, n
+              with zipfile.ZipFile(n) as z:
+                  assert z.testzip() is None
+                  got.update({i.filename: i.CRC for i in z.infolist()})
+          assert got == want
+          print(len(got), "files, all the same")
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$VERSION" CleanScene-$VERSION-part1.zip CleanScene-$VERSION-part2.zip -R "$GITHUB_REPOSITORY" --title "CleanScene $VERSION" --notes "نسخة احتياطي على جزأين. نزّل الاتنين، وفكّهم في نفس الفولدر: C:\CleanScene
+
+          A spare copy in two parts. Download both and extract them into the same folder: C:\CleanScene
+
+          https://cleanscene-app.github.io/"
